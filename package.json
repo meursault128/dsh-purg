@@ -62,11 +62,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/zhmzhm1028-ai/dsh-purg.git"
+    "url": "git+https://github.com/meursault128/dsh-purg.git"
   },
-  "homepage": "https://github.com/zhmzhm1028-ai/dsh-purg#readme",
+  "homepage": "https://github.com/meursault128/dsh-purg#readme",
   "bugs": {
-    "url": "https://github.com/zhmzhm1028-ai/dsh-purg/issues"
+    "url": "https://github.com/meursault128/dsh-purg/issues"
   },
   "dsh": {
     "bundle": {
@@ -84,9 +84,9 @@
     },
     "install": {
       "preferred": "tarball",
-      "tarball": "https://github.com/zhmzhm1028-ai/dsh-purg/releases/latest/download/dsh-purge.tgz",
-      "zip": "https://github.com/zhmzhm1028-ai/dsh-purg/archive/refs/heads/master.zip",
-      "git": "https://github.com/zhmzhm1028-ai/dsh-purg.git"
+      "tarball": "https://github.com/meursault128/dsh-purg/releases/latest/download/dsh-purge.tgz",
+      "zip": "https://github.com/meursault128/dsh-purg/archive/refs/heads/master.zip",
+      "git": "https://github.com/meursault128/dsh-purg.git"
     },
     "compatibility": {
       "dsh": ">=0.2.0-rc.1 <0.3.0",

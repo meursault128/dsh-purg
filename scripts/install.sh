@@ -1,12 +1,12 @@
 #!/bin/sh
-# zhmzhm1028-ai/dsh-purg remote installer for macOS / Linux.
+# meursault128/dsh-purg remote installer for macOS / Linux.
 # Downloads the official GitHub Release tarball (.tgz), verifies SHA256 against
 # SHA256SUMS.txt, stores it in $DSH_HOME/dsh-purge/archives, backs up the target
 # profile package.json, and installs via official `dsh plugin add`.
 # Never modifies global PATH, proxy, npm registry, or auto-restarts DSH.
 set -eu
 
-REPO="zhmzhm1028-ai/dsh-purg"
+REPO="meursault128/dsh-purg"
 PROFILE="${DSH_PROFILE:-}"
 VERSION="${PURGE_VERSION:-}"
 DSH_HOME_ARG="${DSH_HOME:-}"
@@ -93,7 +93,7 @@ if [ -n "$VERSION" ]; then
   VER="${VERSION#v}"
 else
   say_info "checking latest version via market index..."
-  VER="$(curl -fsSL --connect-timeout 20 --max-time 30 -A "dsh-purge-installer" "https://zhmzhm1028-ai.github.io/dsh-purg/index.json" 2>/dev/null \
+  VER="$(curl -fsSL --connect-timeout 20 --max-time 30 -A "dsh-purge-installer" "https://meursault128.github.io/dsh-purg/index.json" 2>/dev/null \
     | sed -n 's/.*"version"[[:space:]]*:[[:space:]]*"\([0-9][0-9]*\.[0-9][0-9]*\.[0-9][0-9]*\)".*/\1/p' | head -n 1 || true)"
   if [ -z "$VER" ]; then
     FINAL_URL="$(curl -fsSLI -o /dev/null -w '%{url_effective}' --connect-timeout 20 --max-time 30 -A "dsh-purge-installer" "https://github.com/$REPO/releases/latest" || true)"

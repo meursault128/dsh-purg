@@ -7,7 +7,7 @@
 <p align="center"><strong>适配版 v1.1.79 · 对应 dsh 0.2.2-rc.5</strong></p>
 
 <p align="center">
-  <a href="https://github.com/zhmzhm1028-ai/dsh-purg/releases"><img src="https://img.shields.io/github/v/release/zhmzhm1028-ai/dsh-purg?label=release&color=1a73e8&style=flat" alt="release"></a>
+  <a href="https://github.com/meursault128/dsh-purg/releases"><img src="https://img.shields.io/github/v/release/meursault128/dsh-purg?label=release&color=1a73e8&style=flat" alt="release"></a>
   <img src="https://img.shields.io/badge/license-MIT-65a30d?style=flat" alt="MIT">
   <img src="https://img.shields.io/badge/dsh-0.2.0--rc.2~0.2.2--rc.5-blue?style=flat" alt="dsh 0.2.0~0.2.2">
   <img src="https://img.shields.io/badge/Node.js-%3E%3D18-339933?logo=node.js&logoColor=fff&style=flat" alt="Node.js">
@@ -17,7 +17,7 @@
   <a href="README.md">中文</a> ·
   <a href="README.en.md">English</a> ·
   <a href="#四安装">快速安装</a> ·
-  <a href="https://github.com/zhmzhm1028-ai/dsh-purg/releases/latest">最新发行包</a> ·
+  <a href="https://github.com/meursault128/dsh-purg/releases/latest">最新发行包</a> ·
   <a href="MIRROR-NOTICE.md">镜像与署名说明</a> ·
   <a href="ADAPTATION-NOTES.md">适配记录</a>
 </p>
@@ -100,7 +100,7 @@
 
 **让 AI 帮你装**，直接把下面这句话发给能操作本机的 Agent：
 
-> 帮我把 https://github.com/zhmzhm1028-ai/dsh-purg 的最新稳定版安装到我正在用的 DeepSeek Harness（优先使用最新 GitHub Release `dsh-purge.tgz` 或 `https://github.com/zhmzhm1028-ai/dsh-purg/archive/refs/heads/master.tar.gz`，不要使用裸 npm 包名 `dsh-purge`）。装好后告诉我实际版本和 profile，由我自己重启 DSH。
+> 帮我把 https://github.com/meursault128/dsh-purg 的最新稳定版安装到我正在用的 DeepSeek Harness（优先使用最新 GitHub Release `dsh-purge.tgz` 或 `https://github.com/meursault128/dsh-purg/archive/refs/heads/master.tar.gz`，不要使用裸 npm 包名 `dsh-purge`）。装好后告诉我实际版本和 profile，由我自己重启 DSH。
 
 ---
 
@@ -111,22 +111,22 @@
 - **DSH 桌面 / Web 界面**：打开 **「插件 → 添加插件」**，在「包名或地址」中粘贴下方任一链接并确认安装：
 
   ```text
-  https://github.com/zhmzhm1028-ai/dsh-purg/releases/latest/download/dsh-purge.tgz
+  https://github.com/meursault128/dsh-purg/releases/latest/download/dsh-purge.tgz
   ```
 
-  （或源码归档：`https://github.com/zhmzhm1028-ai/dsh-purg/archive/refs/heads/master.tar.gz`）
+  （或源码归档：`https://github.com/meursault128/dsh-purg/archive/refs/heads/master.tar.gz`）
 
 - **DSH 官方 CLI**（桌面版请把 `web` 改为 `desktop`，且确保与正在使用的 `DSH_HOME` 一致）：
 
   ```sh
   # Web 宿主
-  dsh plugin --profile web add "https://github.com/zhmzhm1028-ai/dsh-purg/releases/latest/download/dsh-purge.tgz"
+  dsh plugin --profile web add "https://github.com/meursault128/dsh-purg/releases/latest/download/dsh-purge.tgz"
 
   # 桌面宿主（建议先完全退出桌面客户端）
-  dsh plugin --profile desktop add "https://github.com/zhmzhm1028-ai/dsh-purg/releases/latest/download/dsh-purge.tgz"
+  dsh plugin --profile desktop add "https://github.com/meursault128/dsh-purg/releases/latest/download/dsh-purge.tgz"
   ```
 
-> **安全提示**：原 npm 包 `dsh-purge` 下线后已被无关第三方账号抢注，**切勿执行 `dsh plugin add dsh-purge`**。也可以前往 [GitHub Releases 最新版](https://github.com/zhmzhm1028-ai/dsh-purg/releases/latest) 复制指定版本的 `dsh-purge-版本号.tgz` 链接。
+> **安全提示**：原 npm 包 `dsh-purge` 下线后已被无关第三方账号抢注，**切勿执行 `dsh plugin add dsh-purge`**。也可以前往 [GitHub Releases 最新版](https://github.com/meursault128/dsh-purg/releases/latest) 复制指定版本的 `dsh-purge-版本号.tgz` 链接。
 
 ---
 
@@ -138,7 +138,7 @@
 
 ```powershell
 $Installer = Join-Path $env:TEMP ('dsh-purge-install-' + [guid]::NewGuid().ToString('N') + '.ps1')
-Invoke-WebRequest -UseBasicParsing -TimeoutSec 90 -Uri 'https://raw.githubusercontent.com/zhmzhm1028-ai/dsh-purg/master/scripts/install.ps1' -OutFile $Installer
+Invoke-WebRequest -UseBasicParsing -TimeoutSec 90 -Uri 'https://raw.githubusercontent.com/meursault128/dsh-purg/master/scripts/install.ps1' -OutFile $Installer
 powershell -NoProfile -ExecutionPolicy Bypass -File "$Installer" -DryRun
 ```
 
@@ -152,7 +152,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File "$Installer"
 
 ```sh
 TMP_DIR="$(mktemp -d)"
-curl -fsSL --connect-timeout 20 --max-time 90 "https://raw.githubusercontent.com/zhmzhm1028-ai/dsh-purg/master/scripts/install.sh" -o "$TMP_DIR/install.sh"
+curl -fsSL --connect-timeout 20 --max-time 90 "https://raw.githubusercontent.com/meursault128/dsh-purg/master/scripts/install.sh" -o "$TMP_DIR/install.sh"
 sh "$TMP_DIR/install.sh" --dry-run
 ```
 
@@ -166,7 +166,7 @@ sh "$TMP_DIR/install.sh"
 
 ### 4.3 方式三：离线本地目录 / 手动安装（无网环境兜底）
 
-如果目标电脑无法访问 GitHub，可从 [Releases](https://github.com/zhmzhm1028-ai/dsh-purg/releases/latest) 下载 `dsh-purge-1.1.79.tgz` 或 `dsh-purge-1.1.79.zip` 拷贝过去离线安装：
+如果目标电脑无法访问 GitHub，可从 [Releases](https://github.com/meursault128/dsh-purg/releases/latest) 下载 `dsh-purge-1.1.79.tgz` 或 `dsh-purge-1.1.79.zip` 拷贝过去离线安装：
 
 - **直接安装本地 `.tgz`**：
   ```powershell
@@ -390,7 +390,7 @@ dsh plugin --profile web allow-version dsh-purge@1.1.79 --dsh-version <你的精
 宿主版本不同或装了精简产物，锚点对不上时只显示跳过（不会乱改）。缺失项对应的可选包（第三方 mnemon / liangshen 等）没装时属正常，其余仍能完成。
 
 **9. 想在另一台电脑上用**
-有网络时直接在新电脑的 DSH「插件 → 添加插件」填入 `https://github.com/zhmzhm1028-ai/dsh-purg/releases/latest/download/dsh-purge.tgz`（或 `master.tar.gz`）即可；完全离线环境请参考 [INSTALL-OTHER-PC.md](INSTALL-OTHER-PC.md) 拷贝 `.tgz` 或 `.zip` 安装。
+有网络时直接在新电脑的 DSH「插件 → 添加插件」填入 `https://github.com/meursault128/dsh-purg/releases/latest/download/dsh-purge.tgz`（或 `master.tar.gz`）即可；完全离线环境请参考 [INSTALL-OTHER-PC.md](INSTALL-OTHER-PC.md) 拷贝 `.tgz` 或 `.zip` 安装。
 
 ---
 
@@ -419,7 +419,7 @@ dsh plugin --profile web allow-version dsh-purge@1.1.79 --dsh-version <你的精
 
 ## 十二、署名与许可
 
-本项目为 MIT 开源。署名要求沿用原作者条款：借用名称、思路、代码或提示词须署名并写明来源。原始来源：**`YuJunZhiXue/dsh-purge`（作者：小杨）**；全量历史镜像：**`mmparko/dsh-purge`**；`0.2.0~0.2.2-rc.5` 兼容适配：**`ZXEB/dsh-purge`**；本仓库为 **`zhmzhm1028-ai/dsh-purg`** 维护镜像（沿用原作者非盈利条款：不得用于卖课、卖插件、卖 token、倒卖等收费行为）。
+本项目为 MIT 开源。署名要求沿用原作者条款：借用名称、思路、代码或提示词须署名并写明来源。原始来源：**`YuJunZhiXue/dsh-purge`（作者：小杨）**；全量历史镜像：**`mmparko/dsh-purge`**；`0.2.0~0.2.2-rc.5` 兼容适配：**`ZXEB/dsh-purge`**；本仓库为 **`meursault128/dsh-purg`** 维护镜像（沿用原作者非盈利条款：不得用于卖课、卖插件、卖 token、倒卖等收费行为）。
 
 使用范围：本插件只作用于**你自己电脑上已安装的 Harness**（本机 `@deepseek-ai` 包、本地 profile 与 `$DSH_HOME`），以及你有权管理的环境。请勿将其用于他人的设备、账号或信息系统。
 

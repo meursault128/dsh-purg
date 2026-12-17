@@ -107,4 +107,4 @@ issue / PR，也不保证跟进新版 dsh；仓库仍可自用。该状态与「
 
 ## 六、本仓库维护更新记录 / Maintenance updates
 
-- **2026-12-04（v1.1.79）**：保持原版署名、MIT 许可证与历史标签（`upstream-snapshot-6c1d638`、`v1.1.1`…`v1.1.71`）完整不变；参考并合入社区兼容线 [ZXEB/dsh-purge](https://github.com/ZXEB/dsh-purge) `v1.1.79` 对 `dsh 0.2.0-rc.2 ~ 0.2.2-rc.5` 的补丁锚点与运行时适配，修正插件自更新目标仓库为 `zhmzhm1028-ai/dsh-purg` 与 `COPY_NAMES` 目录同步清单，并移除已被第三方抢注的裸包名 `npm` 安装指引。
+- **2026-12-04（v1.1.79）**：保持原版署名、MIT 许可证与历史标签（`upstream-snapshot-6c1d638`、`v1.1.1`…`v1.1.71`）完整不变；参考并合入社区兼容线 [ZXEB/dsh-purge](https://github.com/ZXEB/dsh-purge) `v1.1.79` 对 `dsh 0.2.0-rc.2 ~ 0.2.2-rc.5` 的补丁锚点与运行时适配，修正插件自更新目标仓库为 `meursault128/dsh-purg` 与 `COPY_NAMES` 目录同步清单，并移除已被第三方抢注的裸包名 `npm` 安装指引。

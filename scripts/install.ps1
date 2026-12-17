@@ -1,6 +1,6 @@
 #Requires -Version 5.1
 <#
-  zhmzhm1028-ai/dsh-purg remote installer for Windows (PowerShell 5.1 / 7)
+  meursault128/dsh-purg remote installer for Windows (PowerShell 5.1 / 7)
   Downloads the official GitHub Release tarball (.tgz), verifies SHA256 against
   SHA256SUMS.txt, saves it to a persistent ASCII archive path, backs up the
   target profile package.json, and installs via official `dsh plugin add`.
@@ -28,7 +28,7 @@ param(
 )
 
 $ErrorActionPreference = 'Stop'
-$Repo = 'zhmzhm1028-ai/dsh-purg'
+$Repo = 'meursault128/dsh-purg'
 
 function Say-Ok($m)   { Write-Host "[+] $m" -ForegroundColor Green }
 function Say-Info($m) { Write-Host "[-] $m" }
@@ -128,7 +128,7 @@ try {
   if (-not $ver) {
     try {
       Say-Info 'checking latest version via market index...'
-      $idx = Invoke-RestMethod -Headers @{ 'User-Agent' = 'dsh-purge-installer' } -TimeoutSec 30 -Uri 'https://zhmzhm1028-ai.github.io/dsh-purg/index.json'
+      $idx = Invoke-RestMethod -Headers @{ 'User-Agent' = 'dsh-purge-installer' } -TimeoutSec 30 -Uri 'https://meursault128.github.io/dsh-purg/index.json'
       $ver = [string]$idx.plugins[0].versions[0].version
     } catch {
       Say-Warn "market index query failed ($($_.Exception.Message)); falling back to releases/latest redirect"

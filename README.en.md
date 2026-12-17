@@ -53,10 +53,10 @@ Path detection order: `$DSH_HOME` → `.dsh` next to the dsh launcher → `~/.ds
 
 ### 3.1 Option A — Direct `.tgz` URL via DSH UI or Official CLI (recommended)
 
-Paste the release `.tgz` URL into **Plugins → Add plugin** (or `https://github.com/zhmzhm1028-ai/dsh-purg/archive/refs/heads/master.tar.gz`), or run via CLI (replace `web` with `desktop` for the Desktop app):
+Paste the release `.tgz` URL into **Plugins → Add plugin** (or `https://github.com/meursault128/dsh-purg/archive/refs/heads/master.tar.gz`), or run via CLI (replace `web` with `desktop` for the Desktop app):
 
 ```sh
-dsh plugin --profile web add "https://github.com/zhmzhm1028-ai/dsh-purg/releases/latest/download/dsh-purge.tgz"
+dsh plugin --profile web add "https://github.com/meursault128/dsh-purg/releases/latest/download/dsh-purge.tgz"
 ```
 
 > **Security note:** Do NOT run `dsh plugin add dsh-purge` using the bare npm name (squatted by an unrelated third party after the original package was unpublished).
@@ -67,7 +67,7 @@ dsh plugin --profile web add "https://github.com/zhmzhm1028-ai/dsh-purg/releases
 
 ```powershell
 $Installer = Join-Path $env:TEMP ('dsh-purge-install-' + [guid]::NewGuid().ToString('N') + '.ps1')
-Invoke-WebRequest -UseBasicParsing -TimeoutSec 90 -Uri 'https://raw.githubusercontent.com/zhmzhm1028-ai/dsh-purg/master/scripts/install.ps1' -OutFile $Installer
+Invoke-WebRequest -UseBasicParsing -TimeoutSec 90 -Uri 'https://raw.githubusercontent.com/meursault128/dsh-purg/master/scripts/install.ps1' -OutFile $Installer
 powershell -NoProfile -ExecutionPolicy Bypass -File "$Installer" -DryRun
 powershell -NoProfile -ExecutionPolicy Bypass -File "$Installer"
 ```
@@ -76,14 +76,14 @@ powershell -NoProfile -ExecutionPolicy Bypass -File "$Installer"
 
 ```sh
 TMP_DIR="$(mktemp -d)"
-curl -fsSL --connect-timeout 20 --max-time 90 "https://raw.githubusercontent.com/zhmzhm1028-ai/dsh-purg/master/scripts/install.sh" -o "$TMP_DIR/install.sh"
+curl -fsSL --connect-timeout 20 --max-time 90 "https://raw.githubusercontent.com/meursault128/dsh-purg/master/scripts/install.sh" -o "$TMP_DIR/install.sh"
 sh "$TMP_DIR/install.sh" --dry-run
 sh "$TMP_DIR/install.sh"
 ```
 
 ### 3.3 Option C — Offline / local directory fallback
 
-Download `dsh-purge-1.1.79.tgz` (or `.zip`) from [GitHub Releases](https://github.com/zhmzhm1028-ai/dsh-purg/releases/latest) and run:
+Download `dsh-purge-1.1.79.tgz` (or `.zip`) from [GitHub Releases](https://github.com/meursault128/dsh-purg/releases/latest) and run:
 
 ```powershell
 dsh plugin --profile desktop add D:\dsh-plugins\dsh-purge-1.1.79.tgz
@@ -178,7 +178,7 @@ Misses surface as `skipped` for that entry only and never leave half-patched fil
 
 ## 9. Attribution & license
 
-MIT licensed. Attribution follows the original author's terms: if you reuse the name, the approach, code or prompts, credit the source. Original: **`YuJunZhiXue/dsh-purge` (author: 小杨)**; full archive mirror: **`mmparko/dsh-purge`**; compatibility adaptation (`0.2.0~0.2.2-rc.5`): **`ZXEB/dsh-purge`**; this maintained mirror: **`zhmzhm1028-ai/dsh-purg`**. Non-commercial terms from the original project continue to apply.
+MIT licensed. Attribution follows the original author's terms: if you reuse the name, the approach, code or prompts, credit the source. Original: **`YuJunZhiXue/dsh-purge` (author: 小杨)**; full archive mirror: **`mmparko/dsh-purge`**; compatibility adaptation (`0.2.0~0.2.2-rc.5`): **`ZXEB/dsh-purge`**; this maintained mirror: **`meursault128/dsh-purg`**. Non-commercial terms from the original project continue to apply.
 
 Scope: it operates on **your own installed Harness** (local `@deepseek-ai` packages, profiles and `$DSH_HOME`) or environments you administer. Do not point it at other people's machines, accounts or systems.
 

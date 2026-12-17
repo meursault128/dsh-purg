@@ -17,7 +17,7 @@ concurrency:
 
 jobs:
   release:
-    if: github.repository == 'zhmzhm1028-ai/dsh-purg'
+    if: github.repository == 'meursault128/dsh-purg'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

@@ -1,11 +1,11 @@
-/** Official DSH format-1 plugin market index generator for zhmzhm1028-ai/dsh-purg. */
+/** Official DSH format-1 plugin market index generator for meursault128/dsh-purg. */
 import fs from "node:fs";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
-const REPO = "zhmzhm1028-ai/dsh-purg";
-const MARKET_URL = "https://zhmzhm1028-ai.github.io/dsh-purg/index.json";
+const REPO = "meursault128/dsh-purg";
+const MARKET_URL = "https://meursault128.github.io/dsh-purg/index.json";
 const REPO_ROOT = path.resolve(fileURLToPath(new URL(".", import.meta.url)), "..");
 
 function inlineIconDataUrl() {
@@ -65,8 +65,8 @@ export function buildMarket(
       zh: "dsh-purge 插件源",
     },
     description: {
-      en: "Official DSH format-1 plugin index for zhmzhm1028-ai/dsh-purg (pinned to verified Git commits).",
-      zh: "zhmzhm1028-ai/dsh-purg 正式发行插件索引源（全部版本固定到已发布 Git 提交）。",
+      en: "Official DSH format-1 plugin index for meursault128/dsh-purg (pinned to verified Git commits).",
+      zh: "meursault128/dsh-purg 正式发行插件索引源（全部版本固定到已发布 Git 提交）。",
     },
     plugins: [
       {

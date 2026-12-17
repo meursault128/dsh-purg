@@ -13,12 +13,12 @@
 ## 中文
 
 - 修复 `native-tool-compat` 整包缓冲导致的首字延迟与 DSH 会话统计失真问题（`opencode-go / deepseek-v4.1-flash` 场景下此前会把整步生成时间算作 TTFT、导致输出速度 TPS 虚高至数万 tok/s）。现改为实时流式透传，仅在检测到 DSML 工具调用泄漏时抑制泄漏片段并通过宿主 `agent/request-error`（`DSH_TOOL_FORMAT_RETRY`）触发单次干净重试，连续泄漏仍以 `DSH_TOOL_FORMAT` 止损。
-- 同步维护镜像 `zhmzhm1028-ai/dsh-purg`：更新插件自更新源、工作流与文档仓库地址，补齐 `COPY_NAMES` 中的 `presets`/`skills`/`scripts`/`MIRROR-NOTICE.md` 目录覆盖，并移除已被第三方抢注的裸包名 `npm` 安装指引。
+- 同步维护镜像 `meursault128/dsh-purg`：更新插件自更新源、工作流与文档仓库地址，补齐 `COPY_NAMES` 中的 `presets`/`skills`/`scripts`/`MIRROR-NOTICE.md` 目录覆盖，并移除已被第三方抢注的裸包名 `npm` 安装指引。
 
 ## English
 
 - Fixed `native-tool-compat` whole-response buffering that caused delayed first-token display and skewed DSH session stats (on `opencode-go / deepseek-v4.1-flash`, total generation time was counted as TTFT while decode time shrank to tens of milliseconds, inflating TPS to tens of thousands of tok/s). The guard now streams chunks live in real time and delegates DSML leak recovery to a single clean host retry via `agent/request-error` (`DSH_TOOL_FORMAT_RETRY`), still halting on repeated leaks with `DSH_TOOL_FORMAT`.
-- Synced maintained mirror `zhmzhm1028-ai/dsh-purg`: updated plugin self-update repo, workflows, and documentation URLs; included `presets`/`skills`/`scripts`/`MIRROR-NOTICE.md` in `COPY_NAMES`; and removed bare npm package install instructions after third-party npm squatting.
+- Synced maintained mirror `meursault128/dsh-purg`: updated plugin self-update repo, workflows, and documentation URLs; included `presets`/`skills`/`scripts`/`MIRROR-NOTICE.md` in `COPY_NAMES`; and removed bare npm package install instructions after third-party npm squatting.
 
 # 1.1.78
 

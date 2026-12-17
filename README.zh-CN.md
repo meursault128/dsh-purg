@@ -15,5 +15,5 @@
 
 ```sh
 # 命令行直链安装（桌面端将 web 换成 desktop）
-dsh plugin --profile web add "https://github.com/zhmzhm1028-ai/dsh-purg/releases/latest/download/dsh-purge.tgz"
+dsh plugin --profile web add "https://github.com/meursault128/dsh-purg/releases/latest/download/dsh-purge.tgz"
 ```

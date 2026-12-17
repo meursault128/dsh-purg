@@ -2,8 +2,8 @@
 
 ## 推荐：目标机有网络时（1 分钟装完，无需拷文件）
 
-直接在 **「插件 → 添加插件」** 粘贴本仓库 `.tgz` 链接（或 `https://github.com/zhmzhm1028-ai/dsh-purg/archive/refs/heads/master.tar.gz`）：
-`https://github.com/zhmzhm1028-ai/dsh-purg/releases/latest/download/dsh-purge.tgz`
+直接在 **「插件 → 添加插件」** 粘贴本仓库 `.tgz` 链接（或 `https://github.com/meursault128/dsh-purg/archive/refs/heads/master.tar.gz`）：
+`https://github.com/meursault128/dsh-purg/releases/latest/download/dsh-purge.tgz`
 
 安装后重启 DSH，在面板点击 **「适配 → 应用」** 即可。**请勿使用裸包名 `dsh plugin add dsh-purge`**（原 npm 包已下线并被无关第三方抢注）。
 
@@ -28,7 +28,7 @@
 
 ## 1. 把离线安装包拷过去
 
-从 [GitHub Releases](https://github.com/zhmzhm1028-ai/dsh-purg/releases/latest) 下载下面任意一个文件拷到目标机（U 盘 / 局域网 / 网盘都行）：
+从 [GitHub Releases](https://github.com/meursault128/dsh-purg/releases/latest) 下载下面任意一个文件拷到目标机（U 盘 / 局域网 / 网盘都行）：
 
 - **方式 A（推荐，最省事）**：下载 `dsh-purge-1.1.79.tgz` 放到纯英文路径（例如 `D:\dsh-plugins\dsh-purge-1.1.79.tgz`），直接执行：
   ```powershell
